@@ -1,0 +1,6925 @@
+[
+  {
+    "company": "Ellucian",
+    "skill": "java",
+    "type": "text",
+    "question": "1. Output for C, Java code snippet - function overloading and overriding concept,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "oops",
+    "type": "text",
+    "question": "2.postfix and prefix operators , classes , pointers.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "javascript",
+    "type": "text",
+    "question": "3. Javascript - ES6 concept",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "sql",
+    "type": "text",
+    "question": "4. SQL and DBMS concepts",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "javascript",
+    "type": "text",
+    "question": "5. Asked basic HTML,CSS,JS question. Apart from that discussed the projects mentioned in depth. Topics: 1) Looping  2) HTML   3) CSS   4) JS",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "java",
+    "type": "text",
+    "question": "6. \"Questions from:- c++, objective-c, sql, math, java, data structures, date and time.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "python",
+    "type": "text",
+    "question": "7. One-on-one tech round:- Basic to intermediate oops, java, python basics, sql,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "8. write the approach of problem and if approach can be made better in terms of space and time.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "sql",
+    "type": "text",
+    "question": "9. \"DBMS:: +  Given a situation, write a query accordingly + Difference between primary and foreign key,Composite key + Joins related questions.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "java",
+    "type": "text",
+    "question": "10. OOPS:(java) : Tell about Polymorphism using example. .overridden function .Constructors .Static functions .Inheritance and types",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "javascript",
+    "type": "text",
+    "question": "11. \"React js",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "12. \"Differentiate Between If Else and Switch Statement?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "13. How Will You handle errors in the code?(Exception Handling)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "python",
+    "type": "text",
+    "question": "14. What do you know about context managers in Python?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "sql",
+    "type": "text",
+    "question": "15. What is SQL? How is it different from MongoDB?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "sql",
+    "type": "text",
+    "question": "16. Do we need schema for SQL and MongoDB and how do you store the data in both?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "17. Question Based on Project In the Resume and various use cases of each project.\"",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "ml_ai",
+    "type": "coding",
+    "question": "1.Splitting space separated words which may contain some words in quotes that must be printer together without splitting.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Code to print Prime numbers between a range",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "3. Asked one programming question(Palindrome) and asked to explain the approach and complexity.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "python",
+    "type": "coding",
+    "question": "4. Code Snippets, \"Mostly Guess the Correct Output based questions in languages such as C++, C, Python and Java.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "sql",
+    "type": "coding",
+    "question": "5. SQL queries,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "6. Code to reverse a number and check palindrome",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "python",
+    "type": "coding",
+    "question": "7. Python: Packages and Coding question",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "coding",
+    "question": "8. Given a situation , to enter a name including first,middle and last name .Now select only the last name and give the output as each letter in reverse order.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "coding",
+    "question": "9. Given a set of numbers , choose the numbers that add up to 5",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "coding",
+    "question": "10. Program to find Missing number in an array",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "coding",
+    "question": "11. program on Balanced paranthesis",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "coding",
+    "question": "12. Program to find Maximum subarray",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "coding",
+    "question": "13. Find the min number in an array?(C++)\"",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "text",
+    "question": "1. Asked from resume and project also",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "java",
+    "type": "text",
+    "question": "2. \"What are interfaces and differentiate it with abstract classes (java)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "text",
+    "question": "3. How does web work",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "text",
+    "question": "4. Questions on Software architecture (MVC, etc.)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "javascript",
+    "type": "text",
+    "question": "5. React JS",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. find the missing number in an array , numbers are from 0 to n",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. permutations of a string",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "3. given cites, make to functions connect(a,b) to connect two cities and isconnected(a,b) to check if they are connected or not they asked to write the code + dry run",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "4.\"1. to check if 2 words are anagram or not",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "5. pattern matching,ex: give 2 string \"\"bombay\"\" an \"\"om*\"\", it should print \"\"ombay\"\"",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "6. find saddle points in a matrix, points in a matrix which have the highest value in a row and lowest value in column, print index in sorted order",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "7.given string , remove single vowels, if continuos not remove it, for ex \"\"abbaabb\"\" will be \"\"bbaabb\"\"",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "python",
+    "type": "coding",
+    "question": "8. given matrix of n*n, find m*m matrix with maximum sum, 2<=m<n I used python, but mostly every language was there. Only 5 test cases were there for each,and chances of TLE i felt is very low as timing were pretty much high, 99sec for python\"",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "9. Maximum Subarray",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "10. Anagram string program",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "11. Write a Program on Balanced paranethesis",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "12. Write a Program to find Missing number in an array",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "13. Write a Program to find the maximum subarray",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Surya Software",
+    "skill": "oops",
+    "type": "text",
+    "question": "1. OOPS concept",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surya Software",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Anagram and Subarray easy level problems",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "oops",
+    "type": "text",
+    "question": "1. What is an Object Oriented Language?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "general",
+    "type": "text",
+    "question": "2. List some OOP languages.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "java",
+    "type": "text",
+    "question": "3. Why is Java not considered a pure OOP language? Name one pure OOP language.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "oops",
+    "type": "text",
+    "question": "4. What are the features/pillars of OOPS? Define each.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "general",
+    "type": "text",
+    "question": "5. What are constructors? What are the different types of constructors?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "java",
+    "type": "text",
+    "question": "6. Implement a copy constructor in a language of your choice (mine was Java)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "general",
+    "type": "text",
+    "question": "7. What is call by value and call by reference? Code an example of each.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "java",
+    "type": "text",
+    "question": "8. Explain the Java Memory Management (Heap and Stack Memory)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "general",
+    "type": "text",
+    "question": "9. What is the Big-O of written code? Why?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "sql",
+    "type": "text",
+    "question": "10. Questions on  DSA, DBMS, OOPS, each again characterised into easy, medium and hard levels.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "sql",
+    "type": "text",
+    "question": "11. There were 30 mcqs from dsa, oops, dbms and 2 coding questions of easy-medium level. The mcqs were divided into sections as easy, medium, hard carrying different weightages. In 2nd round, there were questions based on data analysis(pie charts, bar graphs) in which lots of calculations were involved.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "general",
+    "type": "text",
+    "question": "12. How would you test for a hacker trying to hack your data servers. (Security Testing)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "general",
+    "type": "text",
+    "question": "13. Types of testing, functional and non functional.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "general",
+    "type": "text",
+    "question": "14. what are the functional and non functional components of a code.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "ml_ai",
+    "type": "coding",
+    "question": "1.How would you write tests if 100000 people wanted to login to Gmail at the same time?",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Implement a copy constructor.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "general",
+    "type": "coding",
+    "question": "3. Implement call by value and call by reference.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "general",
+    "type": "coding",
+    "question": "4. Given a string and a pattern, return the number of times the pattern appeared in the string.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Amadaus",
+    "skill": "ml_ai",
+    "type": "coding",
+    "question": "5. OOPs based code to make a headphone by inheriting various classes for different parts of the headphone, 6. code to send 5000 emails simultaneously to test an email application.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "general",
+    "type": "text",
+    "question": "1. They asked about the project, the scheme of the project and queries on the project.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "2. Oops with the code and detailing of concepts.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "3. Dsa, return the indices of pairs in an array whose sum is equal target sum.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "dsa",
+    "type": "text",
+    "question": "4. Networking questions - http and flow of information when we click the search button on Google.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "oops",
+    "type": "text",
+    "question": "5. Oops concepts- overloading, overriding, abstraction, interface, inheritance.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "general",
+    "type": "text",
+    "question": "6. Time complexity of recursion",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "javascript",
+    "type": "text",
+    "question": "7. Javascript questions on scope",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "general",
+    "type": "text",
+    "question": "8. Private public and protected access specifiers",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "general",
+    "type": "text",
+    "question": "9. Static methods",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "general",
+    "type": "coding",
+    "question": "1.Puzzle (minimum cuts required to make the cake into 8 equal pieces)\"",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "sql",
+    "type": "coding",
+    "question": "2. SQL commands Find the 6th highest salary, Explain limit and offset , Explain having and group by",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "general",
+    "type": "text",
+    "question": "1. Software development phases",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "sql",
+    "type": "text",
+    "question": "2. Database/project related questions, optimization of project and usage.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "java",
+    "type": "text",
+    "question": "3. Different between c language and java language",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "java",
+    "type": "text",
+    "question": "4. OOPS concept in Java, SQL commands and queries, project related questions, technical questions related to the language mentioned in resume",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "general",
+    "type": "text",
+    "question": "5.Overloading overriding",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "python",
+    "type": "text",
+    "question": "6. Python pass function",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "java",
+    "type": "text",
+    "question": "7. Friend function from java",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "dsa",
+    "type": "text",
+    "question": "8. Name few machine learning algorithms",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "general",
+    "type": "text",
+    "question": "9. About few electronic components Like LDR, Arduino",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "sql",
+    "type": "text",
+    "question": "10. DBMS queries",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "python",
+    "type": "text",
+    "question": "11.What are packages and modules in python",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "python",
+    "type": "text",
+    "question": "12. Name 5 modules used in python",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "python",
+    "type": "text",
+    "question": "13. They asked about PEP in python?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "oops",
+    "type": "text",
+    "question": "14. Inheritance, inheritance types, difference between tuple and list.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "general",
+    "type": "text",
+    "question": "15. Questions related to my project such as my role in my project and questions related to computer networks.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "javascript",
+    "type": "text",
+    "question": "16. SQL Joins SQL keys SQL BASICS 17 What is database? 18 What is schema diagram? 19 How is data stored in DBMS? 20 What is the difference between primary key and unique constraint? 21 OOPs concepts 22 ReactJs",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Pattern generation and special numbers",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Arrays, 2d arrays, string matching",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "general",
+    "type": "coding",
+    "question": "3. Print the first occuring character which has count value more than one",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "general",
+    "type": "coding",
+    "question": "4. Reverse String",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Accenture ",
+    "skill": "general",
+    "type": "coding",
+    "question": "5. Concatenation of Strings",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Epsilon",
+    "skill": "sql",
+    "type": "text",
+    "question": "1. SQL queries",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epsilon",
+    "skill": "html_css",
+    "type": "text",
+    "question": "2. Bootstrap classes",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epsilon",
+    "skill": "javascript",
+    "type": "text",
+    "question": "3.  JavaScript data types",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "general",
+    "type": "text",
+    "question": "1. Projects",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "oops",
+    "type": "text",
+    "question": "2. OOPs based questions (class, functions, inheritance)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "general",
+    "type": "text",
+    "question": "3. How can you contribute to the growing technology",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "html_css",
+    "type": "text",
+    "question": "4.Basic html tags",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "oops",
+    "type": "text",
+    "question": "5. Difference between class and ID selector, about the team work we did in our project, why php is used in projects?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "sql",
+    "type": "text",
+    "question": "6. Questions on SQL- Left Join, Different b/w Truncate and Delete",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "cn",
+    "type": "text",
+    "question": "7. Questions on CN- List the 7 layers of OSI model",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "general",
+    "type": "text",
+    "question": "8. Questions on OS- What is OS",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "general",
+    "type": "text",
+    "question": "9. Questions on your preferred programming language- Syntax, Operators, What makes it distinct from other programming languages etc.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "oops",
+    "type": "text",
+    "question": "10. Questions on OOPS- Polymorphism",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "general",
+    "type": "text",
+    "question": "11. Difference between array and list.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "dsa",
+    "type": "text",
+    "question": "12. What is stack and queue?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "cn",
+    "type": "text",
+    "question": "13.  What is machine learning ?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "general",
+    "type": "text",
+    "question": "14. What is regression?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "python",
+    "type": "text",
+    "question": "15. How is list in python different from list in other languages?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "html_css",
+    "type": "text",
+    "question": "16.  Selectors in CSS and what is the selector for class",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "general",
+    "type": "text",
+    "question": "17. Difference between constant and read only",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "general",
+    "type": "text",
+    "question": "18. Four pillars of OOP’s",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "general",
+    "type": "text",
+    "question": "19. Relationship between tables",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "general",
+    "type": "text",
+    "question": "20. What is an interpreter and compiler?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "general",
+    "type": "text",
+    "question": "21. What is the difference between them?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "python",
+    "type": "text",
+    "question": "22. What is the difference between C and python?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "general",
+    "type": "text",
+    "question": "23. What is a function?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "general",
+    "type": "text",
+    "question": "24. What is a loop?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. program to Reverse String",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. program to Concatenation of Strings",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "ml_ai",
+    "type": "coding",
+    "question": "3.program to remove students to maintain equality marks",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Impelsys",
+    "skill": "python",
+    "type": "coding",
+    "question": "4. minimum sprinkler watering program (language: python)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle",
+    "skill": "sql",
+    "type": "text",
+    "question": "1.SQL queries and joins",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle",
+    "skill": "dsa",
+    "type": "text",
+    "question": "2. About Data structure and algorithms",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle",
+    "skill": "cn",
+    "type": "text",
+    "question": "3. Concepts of networking and OOPs",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "4. Explain JDBC",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle",
+    "skill": "cn",
+    "type": "text",
+    "question": "5. Explain LSTM in machine learning.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle",
+    "skill": "javascript",
+    "type": "text",
+    "question": "6. Questions on html ans Js,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle",
+    "skill": "python",
+    "type": "text",
+    "question": "7. Explain exception handling(python)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "8. Explain API -GET  POST, PUT methods, request body",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle",
+    "skill": "java",
+    "type": "text",
+    "question": "9. Explain JAVA - JDK,JVM,JRE, classes,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle",
+    "skill": "general",
+    "type": "text",
+    "question": "10. Project technicalities",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle",
+    "skill": "javascript",
+    "type": "text",
+    "question": "11. ReactJs(mentioned in resume)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle",
+    "skill": "dsa",
+    "type": "text",
+    "question": "12. BST graph and their algorithm basic questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Program to Swap two numbers",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Program to reverse the LinkedIn list",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle",
+    "skill": "general",
+    "type": "coding",
+    "question": "3. Problems on Buckets",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle",
+    "skill": "oops",
+    "type": "coding",
+    "question": "4. Write code to implement a class, and some code segments to perform some action on a given data.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle",
+    "skill": "general",
+    "type": "coding",
+    "question": "5. Program to Minimize Array size by replacing adjacent integers by their Modulo",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle",
+    "skill": "python",
+    "type": "coding",
+    "question": "6. REST API question- given an api url, perform a fetch request to get required data and display specific fields from the data(used requests module of python)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle",
+    "skill": "general",
+    "type": "coding",
+    "question": "7. Write a program to find a Prime number",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle",
+    "skill": "general",
+    "type": "coding",
+    "question": "8. Write a program to replace any character in a string",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle",
+    "skill": "general",
+    "type": "coding",
+    "question": "9. How to insert a node in a bst",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "KOCH",
+    "skill": "general",
+    "type": "text",
+    "question": "1. Questions on project",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "KOCH",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Write a program that accepts two integers A and X as inputs and calculate B if X is equal to (A+B)/2 (any programming language )",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "KOCH",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Given a number N, find its reverse R and calculate the absolute difference D between N and R. Next find the factors of D and print the number of 2s present in the factors(any programming language)\"",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "FIS",
+    "skill": "general",
+    "type": "text",
+    "question": "1. Asked about project",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "FIS",
+    "skill": "oops",
+    "type": "text",
+    "question": "2.difference between oops and structures",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "FIS",
+    "skill": "general",
+    "type": "text",
+    "question": "3.types of networks",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "FIS",
+    "skill": "sql",
+    "type": "text",
+    "question": "4.query to eliminate duplicate copy in table",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "FIS",
+    "skill": "html_css",
+    "type": "text",
+    "question": "5.basic questions on html as l mentioned in resume",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "FIS",
+    "skill": "oops",
+    "type": "text",
+    "question": "6. questions on inheritance and polymorphism.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "FIS",
+    "skill": "general",
+    "type": "text",
+    "question": "7.had a DB project in my resume so i was asked to draw the schema of the DB",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "FIS",
+    "skill": "python",
+    "type": "text",
+    "question": "8.python (mentioned in resume)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "FIS",
+    "skill": "general",
+    "type": "text",
+    "question": "9.pass keyword",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "FIS",
+    "skill": "general",
+    "type": "text",
+    "question": "10.list and tuples",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "FIS",
+    "skill": "python",
+    "type": "text",
+    "question": "11.datatypes in python",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "FIS",
+    "skill": "python",
+    "type": "text",
+    "question": "12.implement nested if else in python without using nested if elif (you cannot implement switch in python so not possible)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "FIS",
+    "skill": "java",
+    "type": "text",
+    "question": "13.java oops (inheritance,polymorphism,encapsulation,abstraction)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "FIS",
+    "skill": "general",
+    "type": "text",
+    "question": "14.Computer Networks",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "FIS",
+    "skill": "linux",
+    "type": "text",
+    "question": "15.linux",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "FIS",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Write a program on reverse of string",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "FIS",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Write a logic for reversing a string any language",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "FIS",
+    "skill": "ml_ai",
+    "type": "coding",
+    "question": "3. Given an n number of bowls and each filled with some marble's (0-9) if the bowl contains 9 marble's from the last while traversing then make the bowl with 9 marble's as 0 and update the previous bowl before the bowl containing 9 marble's and some corner test cases to be handled.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "FIS",
+    "skill": "general",
+    "type": "coding",
+    "question": "4. Question was may be related to arrangements (combinations)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "FIS",
+    "skill": "general",
+    "type": "coding",
+    "question": "5. odd even program",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Cimpress",
+    "skill": "general",
+    "type": "text",
+    "question": "1. Questions on project,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cimpress",
+    "skill": "java",
+    "type": "text",
+    "question": "2. OOPS concepts: abstraction, encapsulation difference. Abstract classes in java",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cimpress",
+    "skill": "java",
+    "type": "text",
+    "question": "3. Interface in java. How both are different.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cimpress",
+    "skill": "general",
+    "type": "text",
+    "question": "4. Protect data over the network. Encryption. Private key, public key, symmetric asymmetric encryption.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cimpress",
+    "skill": "general",
+    "type": "text",
+    "question": "5. Hashing collisions.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cimpress",
+    "skill": "sql",
+    "type": "text",
+    "question": "6. Database design for auctions project.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cimpress",
+    "skill": "general",
+    "type": "text",
+    "question": "7. Concept of locking in db design. Read locks write locks",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cimpress",
+    "skill": "javascript",
+    "type": "text",
+    "question": "8. ReactJS what is the advantage it provides: Virtual DOM",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cimpress",
+    "skill": "sql",
+    "type": "text",
+    "question": "9. Nosql vs sql which to use, why one is preferred over the other",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cimpress",
+    "skill": "oops",
+    "type": "text",
+    "question": "10. Scenario: parking lot design using concept of classes and objects",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cimpress",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "1. Find cycle in linked list. No hashMap, no fast slow pointers, no length given, code it uniquely",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Cimpress",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Find the element that appears only once",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Cimpress",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "3. Implement stack using 2 queues",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Cimpress",
+    "skill": "python",
+    "type": "coding",
+    "question": "4. Write a Program on Creation of Linked list and insertion, deletion from linked list in Python",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Cimpress",
+    "skill": "sql",
+    "type": "coding",
+    "question": "5.  Given n computers where each computer is denoted by values [rj,sj, cj] rj denotes RAM, sj denotes speed, cj denotes cost. Given Q queries where each query contains [Rj,Sj] find the computer with the minimum cost for each query, if no computers exist return -1 (20Marks)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Cimpress",
+    "skill": "sql",
+    "type": "coding",
+    "question": "6.Implement a lru cache. Given queries Q, queryj can be of 2 types: Type1: 1,get, key Type 2: 2, key,val For type 1 queries, if key exists return its value in the cache, otherwise -1 For type 2 queries, if key exisits update its value,otherwise insert. If cache reaches its maximum size and no more space to insert, remove the key that was least recently accessed, if multiple such keys exist, take the smallest key.(50 Marks)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Microland",
+    "skill": "cn",
+    "type": "text",
+    "question": "1. Questions based on networking",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Microland",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "2. Interviewer focused mainly on projects and and questions were based on technologies used in the project",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Microland",
+    "skill": "general",
+    "type": "text",
+    "question": "3. Basic questions based on C",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Microland",
+    "skill": "sql",
+    "type": "text",
+    "question": "4. SQL, HTML in technical round",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Microland",
+    "skill": "general",
+    "type": "coding",
+    "question": " no information received from students",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Epsilon second drive",
+    "skill": "sql",
+    "type": "text",
+    "question": "1. A lot of DBMS questions were asked (Difference between SQL, NoSQL, Data types, Hashing, Optimization of Databases, Normalization, Joins, etc) and SQL Queries were to be written.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epsilon second drive",
+    "skill": "general",
+    "type": "text",
+    "question": "2. Programming/ basic questions from the programming language of your choice.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epsilon second drive",
+    "skill": "general",
+    "type": "text",
+    "question": "3. Project based questions; candidate might be asked to write queries used in their projects.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epsilon second drive",
+    "skill": "sql",
+    "type": "text",
+    "question": "4. Stored Procedures, Triggers in SQL",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epsilon second drive",
+    "skill": "sql",
+    "type": "text",
+    "question": "5. Various Databases like MongoDB, SQL databases, their uses and case-based questions.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epsilon second drive",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Only one coding question in the Mettl round: Question: Passcode at an office entrance changes every day and is different for every employee. The passcode for an employee to enter the office is a function of total number of days the office has been in operation; added to a sum that is calculated using another function of employee ID number and number of days the employee has worked so far. An employee enters the office by entering their passcode for the day, you need to find the employee ID number and the number of days they have worked at the office so far using the passcode they entered. Approach: Use a recursive approach where the base case is not fixed, and should depend on a variable like the day of employment or employee ID.\"",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "BlueBird",
+    "skill": "python",
+    "type": "text",
+    "question": "1. Define list , traverse the list in Python",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "BlueBird",
+    "skill": "sql",
+    "type": "text",
+    "question": "2. Basic SQL queries",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "BlueBird",
+    "skill": "general",
+    "type": "text",
+    "question": "3. testing, types of testing",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "BlueBird",
+    "skill": "general",
+    "type": "text",
+    "question": "4. what is automation testing, black box testing, white box testing",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "BlueBird",
+    "skill": "general",
+    "type": "text",
+    "question": "5. test cases for mobile battery",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "BlueBird",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "6. Explain the bugs you find in daily life during programming Android versions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "BlueBird",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Prime numbers in range of 1 to 100",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "BlueBird",
+    "skill": "python",
+    "type": "coding",
+    "question": "2. Python create array",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "O9 Solutions",
+    "skill": "sql",
+    "type": "text",
+    "question": "1. There were 2 technical round and in the first round the questions asked were from sql and some coding questions where i was asked to write a code for matrix multiplication",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "O9 Solutions",
+    "skill": "sql",
+    "type": "text",
+    "question": "2. sql questions on find 2nd highest salary and triggers and stored procedure",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "O9 Solutions",
+    "skill": "general",
+    "type": "text",
+    "question": "3. Basic questions then in the second round it was completely on projects that were mentioned in the resume",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "O9 Solutions",
+    "skill": "general",
+    "type": "text",
+    "question": "4. Finally about the o9 Solutions and what do you know about the role that they are offering.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "O9 Solutions",
+    "skill": "python",
+    "type": "text",
+    "question": "5. Joins,views ,rank ,dense rank and basic errors in python like syntax error, type error",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "O9 Solutions",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Write a program for Fibonacci series",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "O9 Solutions",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Find the second greatest element in an array",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "O9 Solutions",
+    "skill": "general",
+    "type": "coding",
+    "question": "3. Prime numbers",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "O9 Solutions",
+    "skill": "general",
+    "type": "coding",
+    "question": "4. Password verification program",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "O9 Solutions",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "5. Palindrome",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "O9 Solutions",
+    "skill": "python",
+    "type": "coding",
+    "question": "6. String reversal Language: preferably Python but they were okay with any language",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "O9 Solutions",
+    "skill": "python",
+    "type": "coding",
+    "question": "7. Matrix multiplication (python/java)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "O9 Solutions",
+    "skill": "sql",
+    "type": "coding",
+    "question": "8. SQL basic questions",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "O9 Solutions",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "9. coding palindrome prime number password validity and printing  pattern",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Toprankers",
+    "skill": "java",
+    "type": "text",
+    "question": "1. logical questions from oops(Java inheritance in depth),",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Toprankers",
+    "skill": "sql",
+    "type": "text",
+    "question": "2. sql-joins",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Toprankers",
+    "skill": "general",
+    "type": "text",
+    "question": "3. recursion",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Toprankers",
+    "skill": "dsa",
+    "type": "text",
+    "question": "4. linkedlist implementation,queue,stack,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Toprankers",
+    "skill": "sql",
+    "type": "text",
+    "question": "5. css,html, dbms- indexing in depth",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Toprankers",
+    "skill": "general",
+    "type": "text",
+    "question": "6. what is difference between anchor tag and link.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Toprankers",
+    "skill": "general",
+    "type": "text",
+    "question": "7. Why we use spam tag",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Toprankers",
+    "skill": "general",
+    "type": "text",
+    "question": "8. How you modify dome model",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Toprankers",
+    "skill": "html_css",
+    "type": "text",
+    "question": "9. what is flex in CSS",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Toprankers",
+    "skill": "general",
+    "type": "text",
+    "question": "10. time complexity of some programs",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Toprankers",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. medium level recursion question",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "FlowEdge",
+    "skill": "dsa",
+    "type": "text",
+    "question": "1. Problems on linked list, array",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "FlowEdge",
+    "skill": "general",
+    "type": "text",
+    "question": "2. OOP concepts",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "FlowEdge",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Function calls",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "FlowEdge",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. C++ based questions",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "oops",
+    "type": "text",
+    "question": "1. How to achieve encapsulation",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "general",
+    "type": "text",
+    "question": "2. Call by value and call by reference",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "dsa",
+    "type": "text",
+    "question": "3. Searching and sorting algorithm with code",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "general",
+    "type": "text",
+    "question": "4. To check if a string is pallidrome or not",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "general",
+    "type": "text",
+    "question": "5. To find duplicate character in a array",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "java",
+    "type": "text",
+    "question": "6. program based on Java encapsulation and polymorphism",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "oops",
+    "type": "text",
+    "question": "7. OOPs concepts, Inheritance and example, Polymorphism with example",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "oops",
+    "type": "text",
+    "question": "8. Difference between abstract class and interfaces",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "sql",
+    "type": "text",
+    "question": "9. Indexing in DBMS",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "sql",
+    "type": "text",
+    "question": "10. Simple queries in SQL",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "general",
+    "type": "text",
+    "question": "11. Operator overloading",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Reverse a string",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "2. Palindrome",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "java",
+    "type": "coding",
+    "question": "3. Bubble sort (java or C)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "oops",
+    "type": "coding",
+    "question": "4. Codes for polymorphism and inheritance",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "sql",
+    "type": "coding",
+    "question": "5. Queries in DBMS",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "6. Reverse string,check palindrome,remove duplicate letters in string,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "MSG Global solution",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "7. check number of palindromes present in given string.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "general",
+    "type": "text",
+    "question": "1. regarding the mini project.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "dsa",
+    "type": "text",
+    "question": "2. Linear Data structures",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "dsa",
+    "type": "text",
+    "question": "3. Search or sort algorithm",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "general",
+    "type": "text",
+    "question": "4. Projects",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "general",
+    "type": "text",
+    "question": "5. hierarchy in exception handling",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "java",
+    "type": "text",
+    "question": "6. jdk vs jvm vs jre",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "general",
+    "type": "text",
+    "question": "7. primary key and foreign key,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "8. explain public static void main",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "1. Program on palindrome",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Program to reverse the string",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "3. How to sort the array in reverse and find second largest element in array",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "general",
+    "type": "coding",
+    "question": "4. Program to find sum of all even numbers from 1 to 100",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Arts for Tech",
+    "skill": "general",
+    "type": "text",
+    "question": " 1 define constructor",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Arts for Tech",
+    "skill": "oops",
+    "type": "text",
+    "question": "2. 4 pillers of oops",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Arts for Tech",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Swapping program and reverse a string",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Tech Mahindra ",
+    "skill": "oops",
+    "type": "text",
+    "question": " 1 OOPS",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Tech Mahindra ",
+    "skill": "sql",
+    "type": "text",
+    "question": "2. DBMS concept",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Tech Mahindra ",
+    "skill": "general",
+    "type": "text",
+    "question": "3. OS concept",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Tech Mahindra ",
+    "skill": "sql",
+    "type": "text",
+    "question": "4. MYSQL",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Tech Mahindra ",
+    "skill": "general",
+    "type": "coding",
+    "question": "1.fibonacci series",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Tech Mahindra ",
+    "skill": "general",
+    "type": "coding",
+    "question": "2.prime number",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Tech Mahindra ",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "3.palindrome",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "KOCH2",
+    "skill": "oops",
+    "type": "text",
+    "question": "1. Oops implementation of abstract class , interface, inheritance, encapsulation, object creation",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "KOCH2",
+    "skill": "general",
+    "type": "text",
+    "question": "2. Dsa (bst),",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "KOCH2",
+    "skill": "java",
+    "type": "text",
+    "question": "3. java (core) ,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "KOCH2",
+    "skill": "sql",
+    "type": "text",
+    "question": "4. dbms (transiction),",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "KOCH2",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "1.Program on Merge sort , Binary serach Tree, linked list",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Carrier",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Very easy DSA program beginner level",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Carrier",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Sting character replace,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Carrier",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "3. bubble sort",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Carrier",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "4. selection sort",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "KOCH apprenticeship",
+    "skill": "general",
+    "type": "text",
+    "question": "1. Technologies used in Projects which are present in Resume.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "KOCH apprenticeship",
+    "skill": "oops",
+    "type": "text",
+    "question": "2. Oops concepts",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "KOCH apprenticeship",
+    "skill": "sql",
+    "type": "text",
+    "question": "3.  SQLqueries",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "KOCH apprenticeship",
+    "skill": "sql",
+    "type": "text",
+    "question": "4. DBMS technical questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "KOCH apprenticeship",
+    "skill": "python",
+    "type": "text",
+    "question": "5. Questions on python, java and DSA.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "KOCH apprenticeship",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "1. Bubble sort,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "KOCH apprenticeship",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Fibonacci,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "KOCH apprenticeship",
+    "skill": "general",
+    "type": "coding",
+    "question": "3. Write a program using array for changing digits of number question.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "IronMountain",
+    "skill": "sql",
+    "type": "text",
+    "question": "1.  SQL queries and questions based on project",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "IronMountain",
+    "skill": "oops",
+    "type": "text",
+    "question": "2. OOPS concepts",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "IronMountain",
+    "skill": "general",
+    "type": "text",
+    "question": "3. About The project",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "IronMountain",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. String programs",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Quantiphi",
+    "skill": "general",
+    "type": "text",
+    "question": "1.What is cloud computing,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quantiphi",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "2. What is GenAI?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quantiphi",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "3.How can GenAI be used at home and colleges,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quantiphi",
+    "skill": "general",
+    "type": "text",
+    "question": "4. Difference between top down and bottom up approaches.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quantiphi",
+    "skill": "java",
+    "type": "coding",
+    "question": "1. Palindrome program ( in Java)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Iron Mountain",
+    "skill": "oops",
+    "type": "text",
+    "question": "1.Oops concepts",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Iron Mountain",
+    "skill": "sql",
+    "type": "text",
+    "question": "2. DBMS technical qns",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Iron Mountain",
+    "skill": "sql",
+    "type": "text",
+    "question": "3. SQL queries and questions based on project",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Iron Mountain",
+    "skill": "python",
+    "type": "text",
+    "question": "4. Questions on python, Java and DSA.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Iron Mountain",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "1. Bubble sort",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Iron Mountain",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Fibonacci",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Iron Mountain",
+    "skill": "sql",
+    "type": "coding",
+    "question": "3. SQL queries",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "java",
+    "type": "text",
+    "question": "1. HTTP status and methods.                                                                                                                                                                                                                                                 2. What is nosql, list, tuple and set.                                                                                                                                                                                                                                                                     3.Some basic Java string questions                                                                                                                                                                                                                                                        4.Oops concepts in detail                                                                                                                                                                                                                                                                             5. Cloud concepts",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "1. Sort the list and give largest number from it.                                                                   2. Coding question prime number                                                                                       3. Code for printing Nth number that is divisible by both number a and b. Input given is N,  a and b",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "python",
+    "type": "coding",
+    "question": "4. Sql queries to write as well as to give expected output of sql, C, Python, C++ code snippet.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "python",
+    "type": "coding",
+    "question": "5. Code for Sorting the list and return largest element in the list                                           6. Sort an array increasing decreasing , print odd even numbers , Language : python         7. Java string question ( Reverse each word in a sentence)                                                  8. Print prime number using java                                                                                            9. Prime factorisation in a given range",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "1. 3 way handshake",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "cloud",
+    "type": "text",
+    "question": "2. Docker: (what is docker file, docker image, docker container)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "3. Nginx",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "4. Types of encryption",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "linux",
+    "type": "text",
+    "question": "5. Difference between encryption and hash and where are they used                                                                                                                                                                                                                                                                                   6. Linux related questions (directory and little concepts)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "7. Firewall related theory",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "javascript",
+    "type": "text",
+    "question": "8. Javascript async await",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "9. Asked about IDS/IPS",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "10. How to improve security of network",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "11. Authorisation vs authentication",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "12. SSD vs HDD",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "13. What is UEFI",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "14. Project + resume related questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "15. Bash scripts basics",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "16. What is GRUB loader?                                                                                                                                                                                                                                                                                                                                                      (round 1)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "17. what is chmod and chown",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "linux",
+    "type": "text",
+    "question": "18. about firewall in linux",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "19. what is NAT",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "cn",
+    "type": "text",
+    "question": "20. what is a subnet and related questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "linux",
+    "type": "text",
+    "question": "21. where are system logs stored in linux",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "cn",
+    "type": "text",
+    "question": "22. router and switch",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "23. http vs https (default ports of http,https,ssh)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "24. how to secure a box",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "25. how is ssh secur",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "26. lateral cyber attack (round 2:)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "linux",
+    "type": "text",
+    "question": "27. experience in linux",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "28. what is WSL",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "29. what kernel does wsl use",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "30. how is wsl implemented in windows",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "31. what is hyper-v",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "32. what is a virtual system",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "33. how to create a virtual system",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "34. questions about curl,grep and basic shell scripting",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "35. what is repeater in burpsuite",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "linux",
+    "type": "text",
+    "question": "36. how to replicate repeater feature in command line",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "dsa",
+    "type": "text",
+    "question": "37. how do u stay updated with infosec                                                                                                                                                                                                                                                                                                                                           38. Questions from resume, projects and tech stacks mentioned",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "dsa",
+    "type": "text",
+    "question": "39. Cryptography and its types and how does asymmetric cryptography works in detail",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "python",
+    "type": "text",
+    "question": "40. Inter process communication  and how is it possible in between files in python",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "cloud",
+    "type": "text",
+    "question": "41. Questions on docker image , docker container and docker compose and docker file",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "linux",
+    "type": "text",
+    "question": "42. Questions on basics of linux and linux commands such as echo, cat,etc",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "linux",
+    "type": "text",
+    "question": "43. Bash scripting commands to make a post request using curl",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "44. RESTful and RESTless api",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "45. Is http stateless or stateful and how If stateless, how does it maintain state of a user",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "46. Why is accept cookies prompt shown in websites nowadays.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "47. What is jwt and how is it better the older ways of tokens and authentication.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "48. How is jwt tamper proof",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "49. What is jwt token secret is leaked",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "50. How to ensure that confidential credentials are not pushed on to github.                                                                                                                                                                                                                                                                              51. Questions on Linux and Computer Networks mainly. Scripting languages as well",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "cn",
+    "type": "text",
+    "question": "52. Explain TCP/IP and SSL protocols",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "53. How will you verify a website you are visiting is authentic and not fake.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "text",
+    "question": "54. Questions on bash",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "python",
+    "type": "text",
+    "question": "55. How would you do user authorization and authentication in Django\"                                                                                                                                                                                                                                              56. multithreading and multiprocessing in python",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "python",
+    "type": "text",
+    "question": "57. what are decorators in python and opinion on rust",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "java",
+    "type": "coding",
+    "question": "1. Java program was to find the age given the date using localdate and period",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "python",
+    "type": "coding",
+    "question": "2. It included questions like finding the frequency of each character and printing it like \"e2r3\" this meaning the e was repeated twice and r was repeated thrice.                                                                                                                                                3. the other program in python which is, giving discount based on the number of books purchased                                                        4. Merge sorted array",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "general",
+    "type": "coding",
+    "question": "5. Count frequency of letters",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "oops",
+    "type": "coding",
+    "question": "6. Programming question on OOPs concept",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Phonepe",
+    "skill": "java",
+    "type": "coding",
+    "question": "7. Convert a given date into years by finding difference from a given date (Easy, 3-lines code using Java library, question was restricted to solve using java only)\"",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Deloitte",
+    "skill": "dsa",
+    "type": "text",
+    "question": "1. explain sdlc life cycle ,structure of html , basic questions on css                                                          2. what is stack",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Deloitte",
+    "skill": "dsa",
+    "type": "text",
+    "question": "3. what is queue",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Deloitte",
+    "skill": "python",
+    "type": "coding",
+    "question": "1. HTML, Javascript and Python                                                                                          2. Print Hello World and Even number",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Amadeus",
+    "skill": "general",
+    "type": "text",
+    "question": " Technical Interview:",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus",
+    "skill": "general",
+    "type": "text",
+    "question": "1. About Project and questions related to that.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus",
+    "skill": "dsa",
+    "type": "text",
+    "question": "2. three DSA questions. (i) Merge two sorted linked list (ii)Find the first occurrence of a palindrome substring present in a string. (iii)Implement stack (overflow and underflow).",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus",
+    "skill": "sql",
+    "type": "text",
+    "question": "3. DBMS: Different type of keys and then he asked me to write a query for a problem statement. Difficulty level of query question was easy.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "4. Stages of Software Development Life Cycle and explain in detail.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus",
+    "skill": "java",
+    "type": "coding",
+    "question": " (i) Merge two sorted linked list (ii)Find the first occurrence of a palindrome substring present in a string. (iii)Implement stack (overflow and underflow). *You can choose any programming language. I did with Java (student experience)*",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "python",
+    "type": "text",
+    "question": "1. Different types of data types in python.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "python",
+    "type": "text",
+    "question": "2. Why is python becoming more famous nowadays.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "text",
+    "question": "3. How will you manage traffic in websites?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "os",
+    "type": "text",
+    "question": "4. Suppose you have a movie booking platform and two people are trying to book the same seat at the same time, then what will you do?(use threads)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "dsa",
+    "type": "text",
+    "question": "5. Which algorithm is used by google maps and explain its working?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "sql",
+    "type": "text",
+    "question": "6. Internal working of joins(cartesian product and all)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "sql",
+    "type": "text",
+    "question": "7. Dbms queries based on scenarios.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "text",
+    "question": "8. About subscription and polling.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "html_css",
+    "type": "text",
+    "question": "9. Bootstrap classes and html css functioning",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "java",
+    "type": "text",
+    "question": "10. Write a java class based on a scenario",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "text",
+    "question": "11. \"Print words inside a bracket for a given string with random values.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "12. Print star pyramid pattern\"                                                                                                                                                                                                                                                                                                        13. What is OOP and explain concepts of OOP along with code examples",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "text",
+    "question": "14. Asked to write program to print words within brackets in a given string",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "text",
+    "question": "15. Program to print pyramid pattern",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "python",
+    "type": "text",
+    "question": "16. Asked aptitude questions like how to get 1L, 2L,…, 9L from a flask of only 9L and 4L\"                                                                                                                                                                                                                   17. Whether the string is anagram or not",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "18. Whether the string contain a given substring or not. If yes, then print remaining string... Example - string : ompati, substring : pa. It should print pati",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "text",
+    "question": "19. 2 matrix based question",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "text",
+    "question": "20. String based question",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "text",
+    "question": "21. divide the given string into substrings having 3 character each",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "sql",
+    "type": "text",
+    "question": "22. sql query - find max salary employee puzzle - 9 balls problem where 9 balls are given and all are of same weight except one. How many steps will it take to identify the unique one.  \"",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "python",
+    "type": "coding",
+    "question": " The questions were from easy to hard level, you could do in any language(mostly c, c++, python, java etc.):                  1. Anagrams",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Substring questions",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "3. Maximum subarray but for 2D array",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "4. Find saddle point in a 2D array",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "5. Remove single vowels from a string",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "6. Suppose you have a string as om* and the entered word is bombay, then print ombay",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "7. Print substring from an input string starting with given pattern",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "8. Find if two given strings are anagram",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "9. Remove single occurring vowels from a string                                                                                                            10. Find sub matrix giving maximum sum of elements                                                                                                           11. Whether the string is anagram or not",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "ml_ai",
+    "type": "coding",
+    "question": "12. Whether the string contain a given substring or not. If yes, then print remaining string... Example - string : ompati, substring : pa It should print pati",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "13. 2 matrix based question",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "14. String based question divide the given string into substrings having 3 character each",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Quinbay Technologies",
+    "skill": "oops",
+    "type": "text",
+    "question": "1. Questions on OOPS",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quinbay Technologies",
+    "skill": "sql",
+    "type": "text",
+    "question": "2. Difference between relational and non-relational databases",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quinbay Technologies",
+    "skill": "javascript",
+    "type": "text",
+    "question": "3. Basics of Javascript",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quinbay Technologies",
+    "skill": "general",
+    "type": "text",
+    "question": "4. Puzzles",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quinbay Technologies",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "1. Palindrome",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Quinbay Technologies",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "2. Detect cycle in a linked list",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Quinbay Technologies",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "3. Merge 2 linked lists",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Quinbay Technologies",
+    "skill": "general",
+    "type": "coding",
+    "question": "4. Pattern printing",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "MSG Global Solutions",
+    "skill": "python",
+    "type": "text",
+    "question": "1. Javascript, html, css, java, python basic concepts",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MSG Global Solutions",
+    "skill": "python",
+    "type": "coding",
+    "question": "1. Python programs",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Thermo Fisher Scientific",
+    "skill": "sql",
+    "type": "text",
+    "question": "1. Questions related to the resume (project, domain, languages)                                                               2. Common interview questions for tech jobs that test your technical skills, problem-solving ability, and how well you adapt to challenges.                                                                                                                                 3. Definitions - operating system and networking, Basic SQL syntax Questions based on Projects",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Thermo Fisher Scientific",
+    "skill": "python",
+    "type": "coding",
+    "question": "1. Python programs                                                                                                                2. Hash, Maps, Graphs, SQL Queries",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Thomson Reuters",
+    "skill": "python",
+    "type": "text",
+    "question": "1. Web Scraping, Automation                                                                                                                 2. Pandas                                                                                                                                                         3. Java                                                                                                                                                                               4. Python",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Thomson Reuters",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "1. Scatter Palindrome , suppose input is [\"bbrg\"] a string is a Scatter Palindrome if it's letters can be rearranged to form a palindrome. Then for bbrg output is 12 It can be rearranged like - b, bb, brb, bbrr, bbgrr, b, rbr, r, rr, rgr, r, g",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "iManage(Internship)",
+    "skill": "general",
+    "type": "text",
+    "question": "1. Questions were based on SDLC and STLC.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "iManage(Internship)",
+    "skill": "general",
+    "type": "text",
+    "question": "2. Application based questions from CN and OS.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "iManage(Internship)",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Simple pattern based coding questions.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle (FSS)",
+    "skill": "java",
+    "type": "text",
+    "question": "1. Two technical interview rounds - mainly focused on SQL queries, Java, OOPs concepts, projects, Exception handling and (prepare well for whatever tech skills mentioned in resume.)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle (FSS)",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "2.diagrammatically explain your project",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle (FSS)",
+    "skill": "java",
+    "type": "text",
+    "question": "3. Diff bw drop truncate delete in sql                                                                                                             4. indexing in sql and why its imp                                                                                                                       5. foreign key and primary key and composite key in dbms                                                                                                                                                              6. Java and its features, OOPs, thread and multithreading, exception handling and its types, get post put in api                                                                                                                                                                                                                 7. what is method overloading and overriding and which one is runtime                                                                                                                                                                 8.  types of Inheritance                                                                                                                         9.is multiple Inheritance allowed in java                                                                                                                                                                                    10. synchronized block and synchronized method in java                                                                                                                 11. abstraction and encapsulation                                                                                                                                                                                                                                               12. Diff bw linked list and arraylist                                                                                                                                  13. what are the diff types of collections in java                                                                                                                         14. Java libraries",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle (FSS)",
+    "skill": "sql",
+    "type": "text",
+    "question": "14. DBMS scenario based question",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle (FSS)",
+    "skill": "java",
+    "type": "coding",
+    "question": "1. Find the count of possible palindromes in string                                                                                                                                           2.Find the count of vowels and consonants in string                                                                                                 3.Prime number with exception handling                                                                                                         4.sql queries to find maximum salary of emp                                                                                         5.doing left join from two tables 6.Based on experience of employees group there salary                                           6. Prime no. and fibonacci code, sql queries                                                                                                              7. Write Inheritance code                                                                                                                                                                                                                                          8. Code in java, find the max no. of ways a graph can be formed using the given no. Of vertices                                                                                                                             9. SQL query - retrieve the details about third highest salary person.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle (FSS)",
+    "skill": "general",
+    "type": "coding",
+    "question": "10. Reverse a string and count the number of vowels and consonants.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "general",
+    "type": "text",
+    "question": "1. Questions based on skillsets mentioned in the resume and some social media improvements",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "java",
+    "type": "text",
+    "question": "1. Basic questions on JAVA",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "general",
+    "type": "text",
+    "question": "2. What is bash? What is shell scripting used for?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "general",
+    "type": "text",
+    "question": "3. What is kernel?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "4. Explain projects mentioned on resume followed by questions related to it.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "general",
+    "type": "text",
+    "question": "5. Discussion on extra curricular activities mentioned on resume.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "java",
+    "type": "coding",
+    "question": "1. Write a program to find a particular word in a given sentence in JAVA. Example: Input: s = \"This is a book\" w = \"book\" Output: True (as the word is present in the given sentence)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Microland",
+    "skill": "os",
+    "type": "text",
+    "question": "1. Questions on networking and cloud computing. Apart from that, questions were primarily focused on the projects and skill-set mentioned in the resume                                                                                        2. Operating systems concepts",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "QSYS",
+    "skill": "oops",
+    "type": "text",
+    "question": "1. Oops",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "QSYS",
+    "skill": "general",
+    "type": "text",
+    "question": "2. Constructors and destructors",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "QSYS",
+    "skill": "java",
+    "type": "text",
+    "question": "3. Properties and advantages of java",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "QSYS",
+    "skill": "java",
+    "type": "text",
+    "question": "4. Spring boot features",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "QSYS",
+    "skill": "python",
+    "type": "text",
+    "question": "5. Example code for inheritance                                                                                                             6. Python related basic questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "QSYS",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. \"Frequency of a substring in a given string Reverse each word of a string \"                              2. \"Kth element Frequency of substring  Sum of numbers \"",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "KOCH",
+    "skill": "general",
+    "type": "text",
+    "question": "1. About project and the technology used in the project.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "KOCH",
+    "skill": "sql",
+    "type": "text",
+    "question": "2. Why the particular tech stack is used?                                                                                                   3. DBMS related questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "KOCH",
+    "skill": "general",
+    "type": "coding",
+    "question": " 1) Print alternate characters from the given string with a space between them. 2) Add the two inputs and add leading zeroes to make the output the specified size.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ascendion ",
+    "skill": "oops",
+    "type": "text",
+    "question": "1. Define OOPS and its four pillars",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ascendion ",
+    "skill": "general",
+    "type": "text",
+    "question": "2. Steps of software development life cycle.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ascendion ",
+    "skill": "general",
+    "type": "coding",
+    "question": " NIL",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Quantum Street AI",
+    "skill": "general",
+    "type": "text",
+    "question": "1. Code of Prime number,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quantum Street AI",
+    "skill": "general",
+    "type": "text",
+    "question": "2. Difference between Dictionary and List.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quantum Street AI",
+    "skill": "general",
+    "type": "text",
+    "question": "3. Difference between Set and List.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quantum Street AI",
+    "skill": "cn",
+    "type": "text",
+    "question": "4. Define AI, Machine Learning, ML Model.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quantum Street AI",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Prime number code and syntax based questions.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Light & Wonder",
+    "skill": "javascript",
+    "type": "text",
+    "question": "1. State management in React",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Light & Wonder",
+    "skill": "javascript",
+    "type": "text",
+    "question": "2. Hooks in React",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Light & Wonder",
+    "skill": "javascript",
+    "type": "text",
+    "question": "3. Inheritance in React",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Light & Wonder",
+    "skill": "oops",
+    "type": "text",
+    "question": "4. Polymorphism",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Light & Wonder",
+    "skill": "java",
+    "type": "text",
+    "question": "5. Difference between Java and C++",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Light & Wonder",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "6. Async and await concepts",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Light & Wonder",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "7. Scenario-based question on async and await",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Light & Wonder",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Reverse a number",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Light & Wonder",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Reverse a string",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Light & Wonder",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "3. Detect a cycle in a linked list",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Light & Wonder",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "4. Check whether a string is a palindrome or not",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "sql",
+    "type": "text",
+    "question": "1. Related to Abstract class, Exception Handling, Joins and SQL Queries",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "oops",
+    "type": "text",
+    "question": "2. What is Abstraction, polymorphism, inheritance?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "dsa",
+    "type": "text",
+    "question": "3. Different sorting techniques",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "dsa",
+    "type": "text",
+    "question": "4. Which is better linear search or the binary search?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "sql",
+    "type": "text",
+    "question": "5. Sql commands",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "sql",
+    "type": "text",
+    "question": "6. Queries on joins",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "1. Binary search Any language can be used",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "ANZ Bank",
+    "skill": "sql",
+    "type": "text",
+    "question": "1. query on insert,update and delete",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "ANZ Bank",
+    "skill": "dsa",
+    "type": "text",
+    "question": "2. definition of data structure",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "ANZ Bank",
+    "skill": "dsa",
+    "type": "text",
+    "question": "3.difference between array and linked list",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "ANZ Bank",
+    "skill": "general",
+    "type": "text",
+    "question": "4.brief about software testing and tools",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "ANZ Bank",
+    "skill": "general",
+    "type": "text",
+    "question": "5.brief about mongodb abd its features.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "ANZ Bank",
+    "skill": "sql",
+    "type": "text",
+    "question": "6.SQL query to find the maximum salary",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "ANZ Bank",
+    "skill": "cloud",
+    "type": "text",
+    "question": "7. About docker",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "ANZ Bank",
+    "skill": "javascript",
+    "type": "text",
+    "question": "8. JavaScript based questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "ANZ Bank",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. program related to array",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "ANZ Bank",
+    "skill": "general",
+    "type": "coding",
+    "question": "2.  find minimum time required to execute a set of processes(process allocation)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "ANZ Bank",
+    "skill": "sql",
+    "type": "coding",
+    "question": "3. SQL query",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "ANZ Bank",
+    "skill": "general",
+    "type": "coding",
+    "question": "4. Meeting rooms II (Leetcode)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "ANZ Bank",
+    "skill": "general",
+    "type": "coding",
+    "question": "5. Dominos Coloring (DP Question)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Archle Labs",
+    "skill": "general",
+    "type": "text",
+    "question": " NA",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Archle Labs",
+    "skill": "general",
+    "type": "coding",
+    "question": " NA",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Unique HR",
+    "skill": "general",
+    "type": "text",
+    "question": " NA",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Unique HR",
+    "skill": "general",
+    "type": "coding",
+    "question": " NA",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "general",
+    "type": "text",
+    "question": "1. Anagram",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "dsa",
+    "type": "text",
+    "question": "2. Bubble sort with time complexity",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "dsa",
+    "type": "text",
+    "question": "3. Stack implementation",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "sql",
+    "type": "text",
+    "question": "4. SQL basic to medium level queries",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "python",
+    "type": "text",
+    "question": "5.Full conceptual knowledge on Java, Python, C, Javascript",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "6. AI",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "oops",
+    "type": "text",
+    "question": "7. OOPS",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "general",
+    "type": "text",
+    "question": "8. SDLC",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "general",
+    "type": "text",
+    "question": "9.  OS concepts",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "general",
+    "type": "text",
+    "question": "10. Scenario based api end point creation",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "general",
+    "type": "text",
+    "question": "11. Given an array of numbers bring all the zeros to the end(no using an extra array)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "cloud",
+    "type": "text",
+    "question": "12. Docker image creation",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "general",
+    "type": "text",
+    "question": "13. Redis and Mongodb related",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "general",
+    "type": "text",
+    "question": "14. Project related (from Resume)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "general",
+    "type": "text",
+    "question": "15. Arrays",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Write a program to  sum numbers from range [1, n] given that it should not be a multiple of x and y. They gave values of n, x and y..",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. rite a program to add adjacent numbers until we found the the numbers are not circular which means the forst number and last number are same and increase the count if the sum of those adjacent numbers is divisible by N. They gave arr[], N.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "general",
+    "type": "coding",
+    "question": "3. Sum of all numbers from 1 to N which are not a multiple of X and Y",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "general",
+    "type": "coding",
+    "question": "4. Find the sum of the couples in an array that are divisible by N and not a wrap around of the non cur circular array.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "general",
+    "type": "coding",
+    "question": "5. Sum of numbers from 1 to N which are not divisible either by x or t",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "general",
+    "type": "coding",
+    "question": "6. Bring all the zeros to the end of the array(the order of other numbers should be preserved and no additional array can be used)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Bottomline",
+    "skill": "general",
+    "type": "coding",
+    "question": "7. Array based programs",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Diona",
+    "skill": "general",
+    "type": "text",
+    "question": " NA",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Diona",
+    "skill": "general",
+    "type": "coding",
+    "question": " NA",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "ANZ (Apprentice Role)",
+    "skill": "java",
+    "type": "text",
+    "question": "1. Java- data types, multithreading, datstructure",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "ANZ (Apprentice Role)",
+    "skill": "python",
+    "type": "text",
+    "question": "2. Python - mutable and immutable, how to pass the value",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "ANZ (Apprentice Role)",
+    "skill": "sql",
+    "type": "text",
+    "question": "3. SQL Queries",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "ANZ (Apprentice Role)",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "1. Code for Sorting and Searching technique",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "ANZ (Apprentice Role)",
+    "skill": "cn",
+    "type": "coding",
+    "question": "2. Scenario based question \"How to move the 1000's terabytes of transaction from one machine to another\" (Asked about approach used for above question)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Esyasoft Technologies",
+    "skill": "dsa",
+    "type": "text",
+    "question": "1. Sorting and searching",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Esyasoft Technologies",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "1. Code for sorting algorithm.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Thought works",
+    "skill": "general",
+    "type": "text",
+    "question": " NA",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Thought works",
+    "skill": "general",
+    "type": "coding",
+    "question": " NA",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Infosys 3",
+    "skill": "general",
+    "type": "text",
+    "question": " NA",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Infosys 3",
+    "skill": "general",
+    "type": "coding",
+    "question": " NA",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "SAP",
+    "skill": "javascript",
+    "type": "text",
+    "question": "1. How does debugging happen in javascript",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "general",
+    "type": "text",
+    "question": "2. DSA Questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "dsa",
+    "type": "text",
+    "question": "3. Questions on DFS and BFS",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "dsa",
+    "type": "text",
+    "question": "4. Difference between Tree and Graph.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "sql",
+    "type": "text",
+    "question": "5. Questions SQL queries.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "sql",
+    "type": "text",
+    "question": "6. Questions on SQL Join",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "7. Questions on DML and DDL.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "sql",
+    "type": "text",
+    "question": "8. What are ACID properties",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "dsa",
+    "type": "text",
+    "question": "9. Questions on Scheduling algorithms, deadlock and deadlock prevention.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "linux",
+    "type": "text",
+    "question": "10. Linux commands for copying a file when you are not the owner of the file.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "python",
+    "type": "text",
+    "question": "11. Which language is executes in terms of interpretability and compilability between Java, Python and C.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "general",
+    "type": "text",
+    "question": "12. String question - to compare two strings and return a result removing the common characters from both strings.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "sql",
+    "type": "text",
+    "question": "13. Questions related to dbms (constraints and indexing).",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "oops",
+    "type": "text",
+    "question": "14.  What do you mean by encapsulation?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "java",
+    "type": "text",
+    "question": "15. What do you mean by abstraction? How can you implement it in Java",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "oops",
+    "type": "text",
+    "question": "16. What do you know about polymorphism?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "sql",
+    "type": "text",
+    "question": "17. Do you know about SQL join operations?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "sql",
+    "type": "text",
+    "question": "18. Give an example for LEFT join and also write a SQL query for the same.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "sql",
+    "type": "text",
+    "question": "19. What is the difference between MYSQL and MongoDB?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "general",
+    "type": "text",
+    "question": "20. Tell me about this Hackathon event that you have mentioned in your resume? What was the problem statement and how did you contribute?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "javascript",
+    "type": "text",
+    "question": "21. What is react.js and jsx in react? (from resume since i had mentioned)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "cn",
+    "type": "text",
+    "question": "22. What is machine learning?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "general",
+    "type": "text",
+    "question": "23. What is supervised,unsupervised,reinforcemnt learning?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "dsa",
+    "type": "text",
+    "question": "24. Give examples of supervised and unsupervised learning algorithms?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "general",
+    "type": "text",
+    "question": "25. Is KNN a supervised or unsupervised?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "cn",
+    "type": "text",
+    "question": "26. Tell me about the OSI Model?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "cn",
+    "type": "text",
+    "question": "27. Why is TCP/IP Model different from OSI Model?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "cn",
+    "type": "text",
+    "question": "28. What is IP address and MAC address?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SAP",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Reverse a string",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "SAP",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "2. How do you search in an BST",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "SAP",
+    "skill": "sql",
+    "type": "coding",
+    "question": "3. SQL question(left join)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "SAP",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "4. Find the number of palindromic substring in the given palindrome string(what is the approach that you use) and the time and space complexity of the approach used.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "SAP",
+    "skill": "general",
+    "type": "coding",
+    "question": "5. longest path in the grid",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "SAP",
+    "skill": "sql",
+    "type": "coding",
+    "question": "6. sql query question and around 10 mcq questions. Mcq's were related to time complexity, finding errors in the code and choosing the correct queries that return the given output.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "SAP",
+    "skill": "java",
+    "type": "coding",
+    "question": "7. \"01110011010\" This is the pattern. You have to print the maximum times consecutive 1's are there in pattern. Use java and write full code. eg. in this pattern  \"111\" has max consecutive one's so o/p should be 3.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "iManage",
+    "skill": "general",
+    "type": "text",
+    "question": " NA",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "iManage",
+    "skill": "python",
+    "type": "coding",
+    "question": "1. write a python code to open a pdf and then extract images from the pdf and then extract text from the pdf",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "iManage",
+    "skill": "general",
+    "type": "coding",
+    "question": "2.  write a program for divisibility by 5",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "MAERSK",
+    "skill": "sql",
+    "type": "text",
+    "question": "1. SQL Window functions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MAERSK",
+    "skill": "sql",
+    "type": "text",
+    "question": "2. SQL Joins",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MAERSK",
+    "skill": "sql",
+    "type": "text",
+    "question": "3. SQL Where Clause",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MAERSK",
+    "skill": "sql",
+    "type": "text",
+    "question": "4. SQL Joins (Time Complexity)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MAERSK",
+    "skill": "general",
+    "type": "text",
+    "question": "5. Relu and Sigmoid functions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MAERSK",
+    "skill": "general",
+    "type": "text",
+    "question": "6. Basics of Large Language Models",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MAERSK",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "7. Basics of Neural Networks",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MAERSK",
+    "skill": "general",
+    "type": "text",
+    "question": "8. Introductory questions on transformers",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "MAERSK",
+    "skill": "python",
+    "type": "coding",
+    "question": "1. Python- List comprehension",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Quinbay Technologies ",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "1.ML based questions related to projects",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quinbay Technologies ",
+    "skill": "sql",
+    "type": "text",
+    "question": "2.DBMS questions along with sql,nosql",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quinbay Technologies ",
+    "skill": "python",
+    "type": "text",
+    "question": "3.Python basic questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quinbay Technologies ",
+    "skill": "java",
+    "type": "text",
+    "question": "4.java basic questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quinbay Technologies ",
+    "skill": "oops",
+    "type": "text",
+    "question": "5. OOPs",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quinbay Technologies ",
+    "skill": "sql",
+    "type": "text",
+    "question": "6. SQL and tech stack of projects",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quinbay Technologies ",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "1. palindrome in a list and to return max length palindromic string",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Quinbay Technologies ",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Armstrong",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Quinbay Technologies ",
+    "skill": "general",
+    "type": "coding",
+    "question": "3. Binary to decimal conversion",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Quinbay Technologies ",
+    "skill": "general",
+    "type": "coding",
+    "question": "4. Anagrams",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Quinbay Technologies ",
+    "skill": "general",
+    "type": "coding",
+    "question": "5. buys and sell the stock and leetcode 925 question no.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "javascript",
+    "type": "text",
+    "question": "1. Difference between Css and Tailwind, Oops concepts, React basic questions.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "2. list vs set vs tuple",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "3. singleton",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "4. super,init and few keywords",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "java",
+    "type": "text",
+    "question": "5. c,java easy to med level qns",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "6. coding qn- balanced parentheses",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "7. chatgpt prompt to find code or solution",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "sql",
+    "type": "text",
+    "question": "8. Sql quires like 2nd highest salay",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "9. difference between method overloading and overiding",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "10. How to handle cookies and session",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "11. How to secure your website",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "12. HTTPS methods",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "13. HTTPS status",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "14. middleware",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "15. Authentication",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "cloud",
+    "type": "text",
+    "question": "16. AWS related questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "cloud",
+    "type": "text",
+    "question": "17. What is docker lightweight",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "18. write a LLM prompt to design a TO-DO application with complete front-end and backend and the explain the complete code.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "javascript",
+    "type": "text",
+    "question": "19.  Basic questions on Javascript",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "20. Basic questions on programming languagues",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "javascript",
+    "type": "text",
+    "question": "21. Basic to intermediate questions on NodeJS and React",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "javascript",
+    "type": "text",
+    "question": "22. History and progress of NodeJS and Javascript",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Reverse the string",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Fibonacci number.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "java",
+    "type": "coding",
+    "question": "3. Gcd using java",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "coding",
+    "question": "4. bit manipulation.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "python",
+    "type": "coding",
+    "question": "5. Write a program to add the digits of a number (integer) in Python and C++.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Plivo",
+    "skill": "general",
+    "type": "text",
+    "question": "1. List, Dictionary",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Plivo",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Questions on list",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Plivo",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. dictionary",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "python",
+    "type": "text",
+    "question": "1. Python Concepts",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "java",
+    "type": "text",
+    "question": "2. java oops",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "sql",
+    "type": "text",
+    "question": "3. DBMS - sql queries",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "1.Subarray,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "2.peak no,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "ml_ai",
+    "type": "coding",
+    "question": "3.tapping rain water,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Eurofins",
+    "skill": "general",
+    "type": "coding",
+    "question": "4.first repeating no, 5.index_number",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "sql",
+    "type": "text",
+    "question": "1.Related to DBMS joins",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "sql",
+    "type": "text",
+    "question": "2. What is a join?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "sql",
+    "type": "text",
+    "question": "3. Explain different types of joins in SQL.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "general",
+    "type": "text",
+    "question": "4. What is diamond inheritence?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "general",
+    "type": "text",
+    "question": "5. What is the difference between group and cogroup?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "oops",
+    "type": "text",
+    "question": "6. What is encapsulation?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "general",
+    "type": "coding",
+    "question": "1.Write a program to check the uniqueness of the string",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Addition of the matrix",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Infosys ",
+    "skill": "general",
+    "type": "text",
+    "question": "1. About the projects",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Infosys ",
+    "skill": "oops",
+    "type": "text",
+    "question": "2. Basic oops",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Infosys ",
+    "skill": "general",
+    "type": "text",
+    "question": "3. SDE",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Infosys ",
+    "skill": "sql",
+    "type": "text",
+    "question": "4. DBMS questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Infosys ",
+    "skill": "sql",
+    "type": "text",
+    "question": "5. mysql",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Infosys ",
+    "skill": "python",
+    "type": "text",
+    "question": "6. python",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Infosys ",
+    "skill": "cloud",
+    "type": "text",
+    "question": "7. cloud technology AWS",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Infosys ",
+    "skill": "sql",
+    "type": "text",
+    "question": "8. DBMS related questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Infosys ",
+    "skill": "general",
+    "type": "text",
+    "question": "9. What is DSA?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Infosys ",
+    "skill": "oops",
+    "type": "text",
+    "question": "10. What are OOPs concepts?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Infosys ",
+    "skill": "sql",
+    "type": "text",
+    "question": "11. Difference between DBMS and RDBMS",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Infosys ",
+    "skill": "general",
+    "type": "text",
+    "question": "12. computer networks",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Infosys ",
+    "skill": "dsa",
+    "type": "text",
+    "question": "13. Explain Bellman Ford algorithm",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Infosys ",
+    "skill": "general",
+    "type": "text",
+    "question": "14. What is Trigger ?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Infosys ",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "15. Explain your project (Default question)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Infosys ",
+    "skill": "sql",
+    "type": "coding",
+    "question": "1. Write the sql query to find maximum marks got in maths subject and print the student name.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Infosys ",
+    "skill": "python",
+    "type": "coding",
+    "question": "2. python ,js related question",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "general",
+    "type": "text",
+    "question": "1. All core subject related questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "dsa",
+    "type": "text",
+    "question": "2. DFS,BFS",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "general",
+    "type": "text",
+    "question": "3. serial link",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "general",
+    "type": "text",
+    "question": "4. encryption ,decryption",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "general",
+    "type": "text",
+    "question": "5. semaphore",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "general",
+    "type": "text",
+    "question": "6. LRU cache",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "os",
+    "type": "text",
+    "question": "7. Paging TLB",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "8. LLM activation functions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "general",
+    "type": "text",
+    "question": "9. in-contect gradient update",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "general",
+    "type": "text",
+    "question": "10. REST API",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "sql",
+    "type": "text",
+    "question": "11. SQL pusedo code",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "cn",
+    "type": "text",
+    "question": "12. subnetting",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "general",
+    "type": "text",
+    "question": "13. security questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "cloud",
+    "type": "text",
+    "question": "14. AWS- IAM",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "general",
+    "type": "coding",
+    "question": " Any language:",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. load spike detector question",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "general",
+    "type": "coding",
+    "question": "2.Roll the string problem",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "3. implement binary search tree,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "4. bubble and merge sort",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "general",
+    "type": "coding",
+    "question": "5. swapping 2 numbers without using third variable",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "sql",
+    "type": "coding",
+    "question": "6. To remove duplicates using sql",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Oracle ",
+    "skill": "sql",
+    "type": "coding",
+    "question": "7. To implement CTE in sql",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Thermofisher",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "1. Ai, ml, dl difference.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Thermofisher",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "2. Types of ml models",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Thermofisher",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "3. What is llm and hallucinations",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Thermofisher",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "4. Which ai tool do you use frequently and why do you use it.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Thermofisher",
+    "skill": "general",
+    "type": "text",
+    "question": "5. How did you make the admin and user logins and what to do if there is any security threat.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Thermofisher",
+    "skill": "general",
+    "type": "text",
+    "question": "6. How did you collect data set for your projects. What to do with error or faulty data.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Thermofisher",
+    "skill": "general",
+    "type": "coding",
+    "question": "1.Given a list of numbers how to normalise them.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Thermofisher",
+    "skill": "general",
+    "type": "coding",
+    "question": "2.Given a set of 5 documents for finding a given word in the documents print the top 3 documents with the result.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Thermofisher",
+    "skill": "python",
+    "type": "coding",
+    "question": "3. Python program.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Koch",
+    "skill": "sql",
+    "type": "text",
+    "question": "1. SQL based question",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Koch",
+    "skill": "sql",
+    "type": "text",
+    "question": "2. types of join",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Koch",
+    "skill": "general",
+    "type": "text",
+    "question": "3. SDLC Lifecycle",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Koch",
+    "skill": "general",
+    "type": "coding",
+    "question": " NA",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Heartsmiths UK Pvt. Ltd",
+    "skill": "javascript",
+    "type": "text",
+    "question": "1. questions related to React.js",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Heartsmiths UK Pvt. Ltd",
+    "skill": "general",
+    "type": "coding",
+    "question": " NA",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Altair india (HPC)",
+    "skill": "linux",
+    "type": "text",
+    "question": "1. Install tomcat and configure it on Linux",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Altair india (HPC)",
+    "skill": "linux",
+    "type": "text",
+    "question": "2. what is tomcat",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Altair india (HPC)",
+    "skill": "linux",
+    "type": "text",
+    "question": "3.  name some linux os",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Altair india (HPC)",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "4. Explain projects Done by you related to HPC or linux",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Altair india (HPC)",
+    "skill": "linux",
+    "type": "coding",
+    "question": "1. add a user with password ( linux) and secure it",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "general",
+    "type": "text",
+    "question": "1.Project based",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "oops",
+    "type": "text",
+    "question": "2.OOPS",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "oops",
+    "type": "text",
+    "question": "3.DIFF BW MULTIPLE,MULTILEVEL AND HYBRID INHERITANCE",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "dsa",
+    "type": "text",
+    "question": "4.mathematical way to check if a number is palindrome",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "sql",
+    "type": "text",
+    "question": "5.Database queries and joins.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "dsa",
+    "type": "text",
+    "question": "6. DSA: search algorithm",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "general",
+    "type": "text",
+    "question": "7. Difference between loop and condition, loop in condition and condition in loop",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "java",
+    "type": "text",
+    "question": "8. Questionsabout final and super key in java",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "python",
+    "type": "text",
+    "question": "9. Difference between Javascript and python, Inheritance, SQL joins, Classes and objects",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "sql",
+    "type": "coding",
+    "question": "1.  piece of code for implementing inheritance, encapsulation and it's real time example, abstraction, interface and it's properties, sql queries.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "SophisTex",
+    "skill": "python",
+    "type": "coding",
+    "question": "2. Must know java and python",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Microland",
+    "skill": "general",
+    "type": "text",
+    "question": "1. Project based questions.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Microland",
+    "skill": "cn",
+    "type": "text",
+    "question": "2. Basics of Networking protocols - Computer network concepts",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Microland",
+    "skill": "general",
+    "type": "coding",
+    "question": " NA",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "html_css",
+    "type": "text",
+    "question": "1. Basic html questions.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "oops",
+    "type": "text",
+    "question": "2. Oops concept.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "sql",
+    "type": "text",
+    "question": "3. Syntax of dbms like creating a table etc",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "general",
+    "type": "text",
+    "question": "4. To write queries from a given table.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "python",
+    "type": "text",
+    "question": "5. Basic syntax and definitions from python.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "general",
+    "type": "text",
+    "question": "6.Difference btw foreign key and primary key",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "sql",
+    "type": "text",
+    "question": "7. Simple SQL queries",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "general",
+    "type": "text",
+    "question": "8. Difference between C vs C++",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "general",
+    "type": "text",
+    "question": "9. Using namespace std;   -> it's explanation",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Cognizant ",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. General questions on C++",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "1. Find the output of the code snippets.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "2. I was also asked to write queries for the schemas provided.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "3. GFG puzzles",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "4. operations of link lists",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "5. Hashing and encryption",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "general",
+    "type": "text",
+    "question": "6. Cloud based concepts and implementations",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "python",
+    "type": "text",
+    "question": "7.Tested Python knowledge",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "ml_ai",
+    "type": "coding",
+    "question": "1.The interviewer had picked up one of my projects and had asked a lot of questions on that particular project. They also asked to demonstrate the project. So, I had to actually run the project, later was asked to explain some parts of the code",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ellucian",
+    "skill": "java",
+    "type": "coding",
+    "question": "2. Programs on Link list and basic data structures (JAVA)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Epicor",
+    "skill": "oops",
+    "type": "text",
+    "question": "1. OOPS concepts",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "sql",
+    "type": "text",
+    "question": "2. DBMS quesries and normal forms",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "general",
+    "type": "text",
+    "question": "3. REST APIs",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "dsa",
+    "type": "text",
+    "question": "4. Searching and sorting Algorithms",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "oops",
+    "type": "text",
+    "question": "5. Class definition",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "oops",
+    "type": "text",
+    "question": "6. Polymorphism it's types with an example",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "oops",
+    "type": "text",
+    "question": "7. Data abstraction",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "os",
+    "type": "text",
+    "question": "8. Prevelant Operating systems in the industry",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "general",
+    "type": "text",
+    "question": "9. What is Interface ?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "dsa",
+    "type": "text",
+    "question": "10. Explain Disc scheduling algorithms",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "dsa",
+    "type": "text",
+    "question": "11. Explain Job scheduling algorithms - Bellman Ford algorithm in detail",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "os",
+    "type": "text",
+    "question": "12. What is a thread, process, deadlock?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "sql",
+    "type": "text",
+    "question": "13. Sql queries on joins",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "14. Explain Normalization and it's types",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "15. Explain Primary key and unique key and their difference",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "sql",
+    "type": "text",
+    "question": "16. All the skills I claimed in the first page of my resume. SQL Update query and find 2nd max salary.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Epicor",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Check Valid Parenthesis,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Epicor",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "2. Traversal of tree,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Epicor",
+    "skill": "general",
+    "type": "coding",
+    "question": "3.Permutations of string in another,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Epicor",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "4. Array sorting",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Epicor",
+    "skill": "java",
+    "type": "coding",
+    "question": "5. Any programming language of our choice preferably Java.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Epicor",
+    "skill": "general",
+    "type": "coding",
+    "question": "6. Pascal's Triangle",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Epicor",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "7. Palindrome number",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Epicor",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "8. Find the last element of a circular linked list.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Epicor",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "9. Write Quick sort program",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Epicor",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "10. One algorithm question and they give a input and output and ask you to write the code for it(for me it was reversing a array but using C).",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Epicor",
+    "skill": "general",
+    "type": "coding",
+    "question": "11. Write a program to remove minimum element in an array",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Epicor",
+    "skill": "oops",
+    "type": "coding",
+    "question": "12. Question on oops concept",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Epicor",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "13. Question on sorting algorithm (Linear , bubble and quick sort)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "sql",
+    "type": "text",
+    "question": "1. Write the SQL Code for finding the second highest salary of an employee in the employee table",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "sql",
+    "type": "text",
+    "question": "2. Write the SQL Code for finding the highest salary of an employee in the employee table",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "3. What is polymorphism explain with code",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "general",
+    "type": "text",
+    "question": "4. Can one try catch block have multiple catch statements?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "general",
+    "type": "text",
+    "question": "5. What is a transaction?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "cloud",
+    "type": "text",
+    "question": "6. What is meant by the term Docker?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "general",
+    "type": "text",
+    "question": "7.Questions on project",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "dsa",
+    "type": "text",
+    "question": "8. DSA questions - binary search, time complexity analysis, reverse string using recursion, find kth largest element in an array",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "oops",
+    "type": "text",
+    "question": "9. More questions were asked on OOPs- types of polymorphism along with code, difference between abstract class and interface, Singleton classes",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "sql",
+    "type": "text",
+    "question": "10. Difference between mongoDB and SQL",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "sql",
+    "type": "text",
+    "question": "11. Questions on DBMS- deadlocks, few sql queries and a puzzle was asked at the end",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "python",
+    "type": "coding",
+    "question": "1.Write code for Fibonacci series (Open to code in any language my preference was python)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "python",
+    "type": "coding",
+    "question": "2. Write a program to parse the boundary elements of a 2D matrix in clockwise direction (Open to code in any language my preference was python)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Surewaves",
+    "skill": "java",
+    "type": "coding",
+    "question": "3. Why are strings immutable in java and how to make them mutable",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "general",
+    "type": "text",
+    "question": " \"There was a panel interview instead of personal interview. There were 3 people, amongst them 1 person from HR team and 1 person from Technical side. Mostly common HR questions were asked, like :-",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "general",
+    "type": "text",
+    "question": "1. Introduce yourself",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "general",
+    "type": "text",
+    "question": "2. Why did you choose this company?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "general",
+    "type": "text",
+    "question": "3. Tell me about your hobbies",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "general",
+    "type": "text",
+    "question": "4. Discuss on the topic \"\"Timeline kills Creativity\"\"",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "general",
+    "type": "text",
+    "question": "5. What are the projects that you have done, and other certifications",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "general",
+    "type": "text",
+    "question": "6. Are you a team player, or a team leader After that the Technical round started. Questions were :-",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "1.Explain OOPS concept in your choice of language (mine was C++)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "java",
+    "type": "text",
+    "question": "2. Why did you choose C++ and not Java?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "general",
+    "type": "text",
+    "question": "3. Write code for Operator overloading, Function overloading and Dynamic binding.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "dsa",
+    "type": "text",
+    "question": "4. Write code for Merge sort and explain",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "dsa",
+    "type": "text",
+    "question": "5. Explain Quick sort",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "6. Explain what is Time Complexity",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "dsa",
+    "type": "text",
+    "question": "7. According to you, what is the definition of Data Structures",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "dsa",
+    "type": "text",
+    "question": "8. Explain what are the ML/AI algorithms you've used in your projects. \"Technical round(50 min):",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "oops",
+    "type": "text",
+    "question": "9.Oops:  Oops, oops pillar, Implement polymorphism(Function Overloading,  Function Overriding), More question on inheritance and polymorphism. Implement class for MakeMyTrip website.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "sql",
+    "type": "text",
+    "question": "10. Dbms:  Normalization and its forms",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "os",
+    "type": "text",
+    "question": "11. OS:  Multi-Threading, Multiprocessing OS, example of OS.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "general",
+    "type": "text",
+    "question": "12. What if two people are booking same ticket and how to handle it?.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "dsa",
+    "type": "text",
+    "question": "13. While searching for a flight how the different airline data are rendered ?\"",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Time Complexity",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "2. OOPS concepts, Sorting Algorithms",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "3. Linked lists, definition and manipulation",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "4. Trees and graphs",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "5. ML/AI algorithms",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "6. Data structures",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Amadeus ",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "7.Implement Tree from scratch from the given arrays.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Bosch Drive",
+    "skill": "python",
+    "type": "text",
+    "question": "1. \"Questions related to language provided in resume Eg. Python",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bosch Drive",
+    "skill": "general",
+    "type": "text",
+    "question": "2. Features, how it will advance in future, how different it is compared to other languages.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bosch Drive",
+    "skill": "python",
+    "type": "text",
+    "question": "3. Libraries, some coding questions, OOPS concepts, DS \" 4 Django,flutter cross questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bosch Drive",
+    "skill": "general",
+    "type": "text",
+    "question": "5. On project",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Bosch Drive",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "1. Sorting",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Chainalytics",
+    "skill": "oops",
+    "type": "text",
+    "question": "1.Oops concepts with real time examples",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Chainalytics",
+    "skill": "sql",
+    "type": "text",
+    "question": "2. Basics of sql(primary key, foreign key, unique, not null)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Chainalytics",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "3. DML and DDL",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Chainalytics",
+    "skill": "general",
+    "type": "text",
+    "question": "4. Basic queries",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Chainalytics",
+    "skill": "general",
+    "type": "text",
+    "question": "5. Aggregate functions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Chainalytics",
+    "skill": "sql",
+    "type": "text",
+    "question": "6. Limit function in dbms Transactions,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Chainalytics",
+    "skill": "sql",
+    "type": "text",
+    "question": "7. ACID properties",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Chainalytics",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Reverse a string",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Chainalytics",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Fibonacci using recursion",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Chainalytics",
+    "skill": "general",
+    "type": "coding",
+    "question": "3. Factorial using recursion",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Chainalytics",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "4. Quick sort and merge sort implementation",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Chainalytics",
+    "skill": "oops",
+    "type": "coding",
+    "question": "5. All OOPS concept implementation",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Chainalytics",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "6. Linked list using oops",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Chainalytics",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "7. Stack implementation using oops",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "CLARIVATE ANALYTICS",
+    "skill": "oops",
+    "type": "text",
+    "question": "1. implement all types of polymorphism",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "CLARIVATE ANALYTICS",
+    "skill": "general",
+    "type": "text",
+    "question": "2. \"Definitions of all DS",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "CLARIVATE ANALYTICS",
+    "skill": "general",
+    "type": "text",
+    "question": "3. Applications of Some DSA",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "CLARIVATE ANALYTICS",
+    "skill": "general",
+    "type": "text",
+    "question": "4. Project related questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "CLARIVATE ANALYTICS",
+    "skill": "dsa",
+    "type": "text",
+    "question": "5. Tree traversal",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "CLARIVATE ANALYTICS",
+    "skill": "java",
+    "type": "text",
+    "question": "6. Some basic questions related to Java program \"",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "CLARIVATE ANALYTICS",
+    "skill": "sql",
+    "type": "text",
+    "question": "7. Thorough Discussion on projects for 35 minutes. Told to write the code of the core logic of the project , database schema and database connectivity. Further discussion on time complexity of the code and how to improve it.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "CLARIVATE ANALYTICS",
+    "skill": "javascript",
+    "type": "text",
+    "question": "8.Javascript Concept check like how to manipulate the dom , 2d array, how javascript is helpful in making the webpage interactive.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "CLARIVATE ANALYTICS",
+    "skill": "sql",
+    "type": "text",
+    "question": "9. Thorough Discussion on 4 pillars of Oops Concept with coding. \" A query on updation",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "CLARIVATE ANALYTICS",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. find unique elements in an array and variation of coin exchange problem",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "CLARIVATE ANALYTICS",
+    "skill": "python",
+    "type": "coding",
+    "question": "2. \"Reverse of list items in python",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "CLARIVATE ANALYTICS",
+    "skill": "general",
+    "type": "coding",
+    "question": "3. Elimination of repeated numbers in list",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "CLARIVATE ANALYTICS",
+    "skill": "java",
+    "type": "coding",
+    "question": "4. String reverse program in Java",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "CLARIVATE ANALYTICS",
+    "skill": "general",
+    "type": "coding",
+    "question": "5. Find the second maximum number in the array.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "CLARIVATE ANALYTICS",
+    "skill": "java",
+    "type": "coding",
+    "question": "6.  Programming language used - Java. : They asked me to code 2 coding questions. one is finding frequency of letters in a string using hashmap method the other one is printing a string excluding special characters.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Deloitte ",
+    "skill": "dsa",
+    "type": "text",
+    "question": "1. Sorting algorithm",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Deloitte ",
+    "skill": "dsa",
+    "type": "text",
+    "question": "2. Search method",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Deloitte ",
+    "skill": "oops",
+    "type": "text",
+    "question": "3. Oops concepts",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Deloitte ",
+    "skill": "sql",
+    "type": "text",
+    "question": "4. DBMS",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Deloitte ",
+    "skill": "general",
+    "type": "text",
+    "question": "5. Project",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Deloitte ",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "6. What is ML",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Deloitte ",
+    "skill": "oops",
+    "type": "text",
+    "question": "7. What is multiclass regression",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Deloitte ",
+    "skill": "general",
+    "type": "text",
+    "question": "8.Program to count no of words",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Deloitte ",
+    "skill": "general",
+    "type": "text",
+    "question": "9.Real word regression example with internal and external factors.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Deloitte ",
+    "skill": "java",
+    "type": "text",
+    "question": "10.Java oops concepts.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Deloitte ",
+    "skill": "java",
+    "type": "text",
+    "question": "11. Questions related to my Java project",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Deloitte ",
+    "skill": "general",
+    "type": "text",
+    "question": "12. How was your progress with Deloitte interviews throughout the day",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Deloitte ",
+    "skill": "java",
+    "type": "coding",
+    "question": "1. Java : Swap a number without a third variable",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Deloitte ",
+    "skill": "java",
+    "type": "coding",
+    "question": "2. Java rotate matrix\"",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Deloitte ",
+    "skill": "general",
+    "type": "coding",
+    "question": "3. Program to count no of words (any language)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Deloitte ",
+    "skill": "python",
+    "type": "coding",
+    "question": "4. Program to replace a word (python)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Deloitte ",
+    "skill": "python",
+    "type": "coding",
+    "question": "5. Program to split 2 words (python)\"",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "EY",
+    "skill": "general",
+    "type": "text",
+    "question": " -",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "EY",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. We had an online coding round. There were 2 questions and we have 1hr 15 minutes to solve it. We could use any language",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Infoedge",
+    "skill": "general",
+    "type": "text",
+    "question": " -",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Infoedge",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Count Frequency of characters,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Infoedge",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. anagram",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Hitachi vantara ",
+    "skill": "oops",
+    "type": "text",
+    "question": "1. Oops(abstraction)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Hitachi vantara ",
+    "skill": "java",
+    "type": "text",
+    "question": "2. Java",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Hitachi vantara ",
+    "skill": "general",
+    "type": "text",
+    "question": "3. Compiler and interpreter",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Hitachi vantara ",
+    "skill": "sql",
+    "type": "text",
+    "question": "4. SQL (ddl)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Hitachi vantara ",
+    "skill": "general",
+    "type": "coding",
+    "question": " Projects",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "GlobalLogic",
+    "skill": "oops",
+    "type": "text",
+    "question": "1. OOPs: All Four pillars of OOPs with its implementation.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "GlobalLogic",
+    "skill": "dsa",
+    "type": "text",
+    "question": "2. Discuss about your favourite Algorithm in DSA(Any One)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "GlobalLogic",
+    "skill": "java",
+    "type": "coding",
+    "question": " 1)Discuss about all four pillars of OOPs along with its implementation. 2)DBMS: Find the 2nd Highest salary from a table(Queries).Rank of the Table(Queries) 3)what is the use of internal keyword in OOPs(java)?(tricky question) 4) Reverse individual Words in a String.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "general",
+    "type": "text",
+    "question": "1. Difference between DNS and DHCP",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "linux",
+    "type": "text",
+    "question": "2.All Linux commands in brief.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "3.Write Linux Command to list the filenames which contains numerals.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "general",
+    "type": "text",
+    "question": "4.TCP VS UDP",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "general",
+    "type": "text",
+    "question": "5.TCP Hand Shake",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "dsa",
+    "type": "text",
+    "question": "6. What is the process that runs in background when you search www.phonepe.com",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "sql",
+    "type": "text",
+    "question": "7. Linux CNS DBMS Cloud Computing questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "sql",
+    "type": "coding",
+    "question": "1.If you have any Project with SQL used(Write the SQL query of (any) used in the Database)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "general",
+    "type": "coding",
+    "question": "2.Every Technical aspect of the project is queried.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "linux",
+    "type": "coding",
+    "question": "3.Android has Linux Kernel but why cant we operate the Linux OS in android phone.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "general",
+    "type": "coding",
+    "question": "4.About the Daemon Process.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "5. sorting,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "6. binary search",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "linux",
+    "type": "coding",
+    "question": "7.List out all the linux/unix commands known by you.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "ml_ai",
+    "type": "coding",
+    "question": "8. Details and instructions about chmod.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "general",
+    "type": "coding",
+    "question": "9. Difference between execute permission for directories and specific files.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "general",
+    "type": "coding",
+    "question": "10. Technologies used in final year project.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "cn",
+    "type": "coding",
+    "question": "11. Networking questions which include osi model,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "cn",
+    "type": "coding",
+    "question": "12. router protocol,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "general",
+    "type": "coding",
+    "question": "13. DNS ,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "general",
+    "type": "coding",
+    "question": "14. difference between hub and switch ,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "general",
+    "type": "coding",
+    "question": "15. ip adress .",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "linux",
+    "type": "coding",
+    "question": "16. Linux based questions such as its architecture,  commands.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "sql",
+    "type": "coding",
+    "question": "17. Dbms questions include normalization,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "PhonePe",
+    "skill": "sql",
+    "type": "coding",
+    "question": "18. difference between relational and non relational database and many more..",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Visionet Systems Inc",
+    "skill": "oops",
+    "type": "text",
+    "question": "1. Basic concepts of oops, 2 .DSA,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Visionet Systems Inc",
+    "skill": "sql",
+    "type": "text",
+    "question": "3.DBMS,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Visionet Systems Inc",
+    "skill": "oops",
+    "type": "text",
+    "question": "4. Oops Concepts",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Visionet Systems Inc",
+    "skill": "sql",
+    "type": "text",
+    "question": "5. MySQL,about project .",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Visionet Systems Inc",
+    "skill": "general",
+    "type": "coding",
+    "question": " No programming questions were asked",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Evalueserve ",
+    "skill": "python",
+    "type": "text",
+    "question": "1. Python basics",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Evalueserve ",
+    "skill": "general",
+    "type": "text",
+    "question": "2. Guess estimate questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Evalueserve ",
+    "skill": "general",
+    "type": "text",
+    "question": "3. Linear regression based questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Evalueserve ",
+    "skill": "sql",
+    "type": "text",
+    "question": "4. DBMS based queries and theoretical questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Evalueserve ",
+    "skill": "python",
+    "type": "coding",
+    "question": "1. Basic questions related to python",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Evalueserve ",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Lists, tuple, dictionary and project related questions",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Evalueserve ",
+    "skill": "general",
+    "type": "coding",
+    "question": "3.  2 rooms - 3 bulbs in one room and corresponding switches in other room. You have only one chance to enter the room and you can on only one switch at a time.how do you find the correct switches for each bulb",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Evalueserve ",
+    "skill": "python",
+    "type": "coding",
+    "question": "4. Sorting in python,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Evalueserve ",
+    "skill": "python",
+    "type": "coding",
+    "question": "5. exchanging key value pair in python, analytic based questions,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Evalueserve ",
+    "skill": "general",
+    "type": "coding",
+    "question": "6. Venn diagram",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Evalueserve ",
+    "skill": "linux",
+    "type": "coding",
+    "question": "7. Unix commands",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Quinbay",
+    "skill": "html_css",
+    "type": "text",
+    "question": "1. Oops concept , basic html tags, abstraction ,interface",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quinbay",
+    "skill": "javascript",
+    "type": "text",
+    "question": "2. HTML CSS JavaScript",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quinbay",
+    "skill": "oops",
+    "type": "text",
+    "question": "3. OOPS Concept",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Quinbay",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "1. Arrays sorting, String Manipulation",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Quinbay",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "2. String Sorting",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Quinbay",
+    "skill": "java",
+    "type": "coding",
+    "question": "3. Reverse a linked list (Java)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Quinbay",
+    "skill": "java",
+    "type": "coding",
+    "question": "4. Find Cycle in a linked list (Java)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Quinbay",
+    "skill": "java",
+    "type": "coding",
+    "question": "5. Find Middle element of linked list(Java)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Ceptes Software Drive",
+    "skill": "python",
+    "type": "text",
+    "question": "1. Difference between python and Java",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ceptes Software Drive",
+    "skill": "python",
+    "type": "text",
+    "question": "2. Why is python better than java?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ceptes Software Drive",
+    "skill": "general",
+    "type": "text",
+    "question": "3. Comparison between different languages",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ceptes Software Drive",
+    "skill": "sql",
+    "type": "text",
+    "question": "4. What is IaaS, PaaS, SaaS? Different types of databases.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ceptes Software Drive",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "5. What is DDL and DML?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ceptes Software Drive",
+    "skill": "general",
+    "type": "text",
+    "question": "6. What is salesforce",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Ceptes Software Drive",
+    "skill": "general",
+    "type": "coding",
+    "question": " No programming questions were asked",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Capgemini(Dec)",
+    "skill": "general",
+    "type": "text",
+    "question": "1. My projects and internships.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Capgemini(Dec)",
+    "skill": "sql",
+    "type": "text",
+    "question": "2. DBMS , OOPS , DSA,OS and HR questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Capgemini(Dec)",
+    "skill": "python",
+    "type": "coding",
+    "question": "1. What is Slicing in Python?",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Accenture",
+    "skill": "general",
+    "type": "text",
+    "question": "1. tell about your projects,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Accenture",
+    "skill": "general",
+    "type": "text",
+    "question": "2.design of project implementation,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus (Dec)",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "1.Explain OOPS concept in your choice of language (mine was C++)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus (Dec)",
+    "skill": "java",
+    "type": "text",
+    "question": "2. Why did you choose C++ and not Java?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus (Dec)",
+    "skill": "dsa",
+    "type": "text",
+    "question": "3. Explain Quick sort",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus (Dec)",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "4. Explain what is Time Complexity",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus (Dec)",
+    "skill": "dsa",
+    "type": "text",
+    "question": "5. According to you, what is the definition of Data Structures",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus (Dec)",
+    "skill": "dsa",
+    "type": "text",
+    "question": "6. Explain what are the ML/AI algorithms you've used in your projects. and some other follow up questions were there, after that the interview was concluded.\"",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Amadeus (Dec)",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Write code for Operator overloading, Function overloading and Dynamic binding.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Amadeus (Dec)",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "2. Write code for Merge sort and explain",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "TATA ELXSI",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": " Explain Project",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "TATA ELXSI",
+    "skill": "oops",
+    "type": "coding",
+    "question": "1. What is the use of internal keyword in OOPs?",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "TATA ELXSI",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Reverse individual Words in a String",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "general",
+    "type": "text",
+    "question": "1. Questions related to the topics which I mentioned in resume,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "general",
+    "type": "text",
+    "question": "2. About final year project",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. C++ code snippets",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. simple programs were given to solve and  some puzzles were also asked.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Lights& Wonder",
+    "skill": "general",
+    "type": "text",
+    "question": " General technical interview",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Testvagrant",
+    "skill": "general",
+    "type": "text",
+    "question": " Project",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Testvagrant",
+    "skill": "general",
+    "type": "coding",
+    "question": " Only coding question given",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "TCS (Ninja)",
+    "skill": "oops",
+    "type": "text",
+    "question": " OOPs concepts,basic HR questions.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "AXA",
+    "skill": "general",
+    "type": "text",
+    "question": " About projects, goals for the next 5 years",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "AXA",
+    "skill": "sql",
+    "type": "coding",
+    "question": " DBMS- Queries and Joins",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Entune",
+    "skill": "general",
+    "type": "text",
+    "question": " No programming  questions only based on project",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Entune",
+    "skill": "general",
+    "type": "coding",
+    "question": " Project related questions only",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "dhiOmics",
+    "skill": "python",
+    "type": "text",
+    "question": " Technical questions related to SQL and PYTHON.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "dhiOmics",
+    "skill": "python",
+    "type": "coding",
+    "question": " Basic Python programs",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "general",
+    "type": "text",
+    "question": "1.Completely project related questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "cn",
+    "type": "text",
+    "question": "2. Oops, Networking",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "dsa",
+    "type": "text",
+    "question": "3. Data Structures",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "general",
+    "type": "coding",
+    "question": "1.LeetCode Balloons problem : Find Maximum number of balloon",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Publicis Sapient",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Program to find Prime Numbers Between given Interval",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Microland",
+    "skill": "java",
+    "type": "text",
+    "question": "1. Basics about java",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Microland",
+    "skill": "general",
+    "type": "text",
+    "question": "2. project related questions.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Microland",
+    "skill": "general",
+    "type": "coding",
+    "question": " Nothing",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Msg global solutions ",
+    "skill": "dsa",
+    "type": "text",
+    "question": "1. DSA,coading in array ,linked list etc",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Msg global solutions ",
+    "skill": "general",
+    "type": "coding",
+    "question": "1.Program to delete second last node,",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Msg global solutions ",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. Program to find minimum of two array element",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Msg global solutions ",
+    "skill": "java",
+    "type": "coding",
+    "question": "3. Coding questions in java",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "QSC India",
+    "skill": "oops",
+    "type": "text",
+    "question": "1. Pillars in oops with real world examples",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "QSC India",
+    "skill": "java",
+    "type": "text",
+    "question": "2. Singleton, multithreading in java, why do you prefer java more",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "QSC India",
+    "skill": "cn",
+    "type": "text",
+    "question": "3. OSI model, http vs https, ARPA, router, switch",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "QSC India",
+    "skill": "sql",
+    "type": "text",
+    "question": "4. DDL, DML commands and sql queries",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "QSC India",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "5. Explain the testing processes you would execute on your projects(role specific question)",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "QSC India",
+    "skill": "linux",
+    "type": "text",
+    "question": "6. grep command",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "QSC India",
+    "skill": "sql",
+    "type": "text",
+    "question": "7. Questions about DBMS, CNS and OOPS.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "QSC India",
+    "skill": "ml_ai",
+    "type": "text",
+    "question": "8. Detailed questioning about projects and resume.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "QSC India",
+    "skill": "general",
+    "type": "text",
+    "question": "9. Asked to write code/pseudocode to questions in any preferred language.",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "QSC India",
+    "skill": "java",
+    "type": "text",
+    "question": "10. Topics asked on: Oops, cns, DBMS, java, c, OS, testing, unix, puzzles",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "QSC India",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "1. Palindrome program",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "QSC India",
+    "skill": "ml_ai",
+    "type": "coding",
+    "question": "2. Program to Swap two numbers without 3rd variable. Give and explain with examples all the approaches.",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "QSC India",
+    "skill": "general",
+    "type": "coding",
+    "question": "3. Program to handle Division by 0 exception (to check my knowledge in try catch block)",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Tata Elxsi",
+    "skill": "general",
+    "type": "text",
+    "question": "1. questions on c programming, pointers,",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Tata Elxsi",
+    "skill": "dsa",
+    "type": "text",
+    "question": "2. data structures, linked list basic",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Tata Elxsi",
+    "skill": "oops",
+    "type": "text",
+    "question": "3. In Techical interview they asked about project,oops ,basic questions on programmimg languages",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Tata Elxsi",
+    "skill": "general",
+    "type": "text",
+    "question": "4. questions were asked based on what you have mentioned in your resume",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Tata Elxsi",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "1. sorting program",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Tata Elxsi",
+    "skill": "general",
+    "type": "coding",
+    "question": "2. reverse of a number program",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Falca ESolutions",
+    "skill": "dsa",
+    "type": "text",
+    "question": "1. Asked for certain basic data structures questions",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Falca ESolutions",
+    "skill": "general",
+    "type": "text",
+    "question": "2. Difference between authentication and permission",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Falca ESolutions",
+    "skill": "dsa",
+    "type": "text",
+    "question": "3. What is bubble sort ?",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "Falca ESolutions",
+    "skill": "general",
+    "type": "coding",
+    "question": "1. Anagram program",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Falca ESolutions",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "2. bubble sort program",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "Falca ESolutions",
+    "skill": "dsa",
+    "type": "coding",
+    "question": "3. quick sort program",
+    "difficulty": "advanced"
+  },
+  {
+    "company": "IT Orizon",
+    "skill": "oops",
+    "type": "text",
+    "question": "1. OOPS concept",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "IT Orizon",
+    "skill": "java",
+    "type": "text",
+    "question": "2. Java Basics",
+    "difficulty": "intermediate"
+  },
+  {
+    "company": "IT Orizon",
+    "skill": "general",
+    "type": "coding",
+    "question": " NA",
+    "difficulty": "advanced"
+  }
+]
